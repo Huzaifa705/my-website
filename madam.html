@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madam's Boutique - Premium Designer Collections</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#"><i class="fas fa-gem"></i> Madam's Boutique</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#collections">Collections</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#compare">Compare</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link cart-icon" href="#" id="cartIcon"><i class="fas fa-shopping-cart"></i> <span class="cart-count" id="cartCount">0</span></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto hero-content text-center">
+                    <h1 class="hero-title">Madam's Boutique</h1>
+                    <p class="hero-subtitle">Discover premium designer collections curated exclusively for the modern woman</p>
+
+                    <!-- Search Bar -->
+                    <div class="hero-search-container">
+                        <div class="search-wrapper">
+                            <input type="text" class="hero-search-input" id="heroSearchInput" placeholder="Search your outfit">
+                            <i class="fas fa-search search-icon"></i>
+                            <div class="search-dropdown" id="searchDropdown"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Horizontal Text Scroller -->
+    <div class="text-scroller">
+        <div class="scroller-content">
+            <span>✨ All taxes are applied on products ✨ Free delivery on all orders ✨ All taxes are applied on products ✨ Free delivery on all orders ✨ All taxes are applied on products ✨ Free delivery on all orders ✨</span>
+        </div>
+    </div>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections-section visible">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Collections</h2>
+                <p class="section-subtitle">Handpicked luxury pieces from renowned designers</p>
+            </div>
+
+            <!-- Designer Collection -->
+            <div class="collection-header">
+                <h3 class="collection-title">Designer Collection</h3>
+                <p>Exclusive haute couture pieces</p>
+            </div>
+            <div class="row" id="designerCollection"></div>
+
+            <!-- Branded Wear Collection -->
+            <div class="collection-header">
+                <h3 class="collection-title">Branded Wear Collection</h3>
+                <p>Premium international brands</p>
+            </div>
+            <div class="row" id="brandedCollection"></div>
+
+            <!-- Unstitched Garments Collection -->
+            <div class="collection-header">
+                <h3 class="collection-title">Unstitched Garments Collection</h3>
+                <p>Customize your perfect fit</p>
+            </div>
+            <div class="row" id="unstitchedCollection"></div>
+
+            <!-- Accessories Collection -->
+            <div class="collection-header">
+                <h3 class="collection-title">Accessories Collection</h3>
+                <p>Complete your look</p>
+            </div>
+            <div class="row" id="accessoriesCollection"></div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Our Gallery</h2>
+                <p class="section-subtitle">Our most popular and trending collections</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1760624294469-550753ec203a?w=600&auto=format&fit=crop" alt="Gallery 1" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800" alt="Gallery 2" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=800" alt="Gallery 3" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800" alt="Gallery 4" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1761695939620-a18c88ab83b7?q=80&w=687&auto=format&fit=crop" alt="Gallery 5" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1597358371607-5987dd7da3d6?q=80&w=687&auto=format&fit=crop&" alt="Gallery 6" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=800" alt="Gallery 7" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1658440538229-66b09c9d5044?w=800" alt="Gallery 8" class="gallery-img img-fluid rounded shadow">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&auto=format&fit=crop&" alt="Gallery 9" class="gallery-img img-fluid rounded shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="compare">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Compare Products</h2>
+                <p class="section-subtitle">Select products from any collection to compare side by side</p>
+            </div>
+            <div class="comparison-container">
+                <div class="comparison-selector" id="compareSelector">
+                    <!-- Comparison checkboxes will be generated by JS -->
+                </div>
+                <button class="hero-btn" onclick="compareProducts()" style="margin-bottom: 2rem;">Compare Selected</button>
+                <div class="comparison-table" id="comparisonTable">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>Feature</th>
+                                <th id="compareCol1">Product 1</th>
+                                <th id="compareCol2">Product 2</th>
+                            </tr>
+                        </thead>
+                        <tbody id="comparisonBody">
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">About Us</h2>
+                <p class="section-subtitle">Where elegance meets excellence</p>
+            </div>
+            <div class="about-content">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800" alt="About Us" class="about-image">
+                </div>
+                <div>
+                    <p>Founded with a passion for bringing the finest designer collections to discerning women, Madam's Boutique has become a destination for those who appreciate quality, elegance, and timeless style.</p>
+                    <p>We carefully curate each piece in our collection, ensuring that every item meets our exacting standards of craftsmanship, fabric quality, and design excellence.</p>
+                    <p>Our commitment goes beyond fashion – we believe in creating lasting relationships with our clients, understanding their unique style, and helping them express their individuality through our exclusive collections.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="section-subtitle">We'd love to see you in person</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Shop 15, Fortress Square Mall<br>Lahore, Pakistan 54000</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+92 321 4567890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>contact@madamsboutique.pk</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon - Sat: 11AM - 9PM<br>Sunday: 2PM - 8PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3403.068349325968!2d74.35462931512!3d31.475377281386!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDI4JzMxLjQiTiA3NMKwMjEnMjAuNyJF!5e0!3m2!1sen!2s!4v1234567890123!5m2!1sen!2s"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Madam's Boutique. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/madamsboutique" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/madamsboutique" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="https://twitter.com/madamsboutique" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="https://wa.me/923214567890" target="_blank" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-content-custom">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-body-custom">
+                <div class="modal-carousel">
+                    <img src="" alt="Product" class="carousel-image" id="modalImage">
+                </div>
+                <div class="modal-details">
+                    <p class="modal-designer" id="modalDesigner"></p>
+                    <h2 id="modalProductName"></h2>
+                    <div class="rating-container">
+                        <div class="stars" id="modalStars">
+                            <i class="fas fa-star star" data-rating="1"></i>
+                            <i class="fas fa-star star" data-rating="2"></i>
+                            <i class="fas fa-star star" data-rating="3"></i>
+                            <i class="fas fa-star star" data-rating="4"></i>
+                            <i class="fas fa-star star" data-rating="5"></i>
+                        </div>
+                        <span id="ratingText">Rate this product</span>
+                    </div>
+                    <p id="modalDescription"></p>
+                    <div class="product-specs">
+                        <p><strong>Fabric:</strong> <span id="modalFabric"></span></p>
+                        <p><strong>Care:</strong> <span id="modalCare"></span></p>
+                        <p><strong>Availability:</strong> <span id="modalAvailability"></span></p>
+                    </div>
+                    <div class="quantity-selector">
+                        <button class="qty-btn" id="decreaseQty">-</button>
+                        <span class="qty-value" id="qtyValue">1</span>
+                        <button class="qty-btn" id="increaseQty">+</button>
+                    </div>
+                    <p class="modal-price" id="modalPrice"></p>
+                    <button class="inquiry-btn" id="addToCartBtn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-cart"></i> Shopping Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">PKR 0</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Checkout Notification -->
+    <div class="checkout-notification" id="checkoutNotification">
+        <i class="fas fa-check-circle"></i>
+        <h4>Order Placed Successfully!</h4>
+        <p>Thank you for shopping with Madam's Boutique. We'll contact you shortly to confirm your order.</p>
+    </div>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>
